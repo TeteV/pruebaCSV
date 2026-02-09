@@ -1,0 +1,43 @@
+id,nombre,apellido,email,departamento,fecha_registro,salario
+101,Juan,Pérez,juan.perez@email.com,Ventas,2023-01-15,2500.50
+102,María,García,mgarcia@email.com,Marketing,2023-02-20,2800.00
+103,Carlos,Rodríguez,crodriguez@email.com,IT,2023-03-10,3200.75
+104,Ana,Martínez,amartinez@email.com,Recursos Humanos,2023-04-05,2600.00
+105,Luis,Sánchez,lsanchez@email.com,Ventas,2023-05-12,2550.00
+106,Elena,Moreno,emoreno@email.com,IT,2023-06-01,3100.00
+107,Ricardo,Gómez,rgomez@email.com,Marketing,2023-06-15,2750.25
+108,Sofía,López,slopez@email.com,Ventas,2023-07-04,2480.00
+109,Fernando,Ruiz,fruiz@email.com,Finanzas,2023-07-22,3500.00
+110,Lucía,Díaz,ldiaz@email.com,Recursos Humanos,2023-08-10,2650.00
+111,Diego,Torres,dtorres@email.com,IT,2023-08-25,3300.50
+112,Beatriz,Castro,bcastro@email.com,Ventas,2023-09-05,2520.00
+113,Javier,Ortiz,jortiz@email.com,Marketing,2023-09-18,2900.00
+114,Marta,Rubio,mrubio@email.com,Finanzas,2023-10-02,3450.75
+115,Sergio,Marín,smarin@email.com,IT,2023-10-20,3150.00
+116,Julia,Sanz,jsanz@email.com,Recursos Humanos,2023-11-03,2700.00
+117,Andrés,Vega,avega@email.com,Ventas,2023-11-15,2600.25
+118,Paula,Gil,pgil@email.com,Marketing,2023-12-01,2850.00
+119,Marcos,Navarro,mnavarro@email.com,IT,2023-12-12,3250.00
+120,Clara,Blanco,cblanco@email.com,Finanzas,2023-12-28,3600.00
+121,David,Hernández,dhernandez@email.com,Ventas,2024-01-10,2580.00
+122,Laura,Jiménez,ljimenez@email.com,IT,2024-01-25,3150.50
+123,Manuel,Álvarez,malvarez@email.com,Marketing,2024-02-05,2780.00
+124,Irene,Romero,iromero@email.com,Recursos Humanos,2024-02-18,2620.00
+125,Pablo,Alonso,palonso@email.com,Finanzas,2024-03-02,3400.00
+126,Sara,Gutiérrez,sgutierrez@email.com,Ventas,2024-03-15,2510.75
+127,Jorge,Navas,jnavas@email.com,IT,2024-04-01,3350.00
+128,Natalia,Ramos,nramos@email.com,Marketing,2024-04-12,2820.50
+129,Álvaro,Gil,agil@email.com,Finanzas,2024-04-28,3550.00
+130,Cristina,Delgado,cdelgado@email.com,Recursos Humanos,2024-05-05,2680.00
+131,Gabriel,Marín,gmarin@email.com,Ventas,2024-05-20,2540.00
+132,Alicia,Soler,asoler@email.com,IT,2024-06-03,3200.00
+133,Adrián,Peña,apena@email.com,Marketing,2024-06-18,2790.25
+134,Raquel,Blanco,rblanco@email.com,Finanzas,2024-07-02,3480.50
+135,Samuel,Cano,scano@email.com,IT,2024-07-15,3100.00
+136,Marina,Ortega,mortega@email.com,Ventas,2024-08-01,2600.00
+137,Iván,Fuentes,ifuentes@email.com,Recursos Humanos,2024-08-14,2720.00
+138,Mónica,Serrano,mserrano@email.com,Marketing,2024-08-30,2860.00
+139,Hugo,Molina,hmolina@email.com,Finanzas,2024-09-10,3650.00
+140,Silvia,Iglesias,siglesias@email.com,IT,2024-09-25,3280.75
+
+
